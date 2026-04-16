@@ -3,7 +3,16 @@
     "allow": [
       "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --yes)",
       "Bash(npm install *)",
-      "Bash(npx shadcn@latest init --defaults)"
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add card input label form select textarea dialog alert-dialog dropdown-menu table badge avatar separator tabs sonner skeleton progress calendar popover command sheet breadcrumb pagination alert checkbox radio-group switch tooltip --yes)",
+      "Bash(mkdir -p /c/Users/cakap/Desktop/sapawarga/src/app/api/auth/\\\\\\\\[...nextauth\\\\\\\\])",
+      "Bash(mkdir -p \"/c/Users/cakap/Desktop/sapawarga/src/app/api/auth/[...nextauth]\")",
+      "Bash(npm run *)",
+      "Bash(xargs grep *)",
+      "Bash(find src/app/api -name '*.ts' -exec sed -i 's/'\\\\''pengurus_rt'\\\\'', '\\\\''pengurus_rw'\\\\'', '\\\\''admin'\\\\''/'\\\\''ketua_rt'\\\\'', '\\\\''sekretaris_rt'\\\\'', '\\\\''bendahara_rt'\\\\'', '\\\\''ketua_lorong'\\\\'', '\\\\''ketua_rw'\\\\'', '\\\\''admin'\\\\''/g' '{}' ';')",
+      "Bash(find src/app/api -name '*.ts' -exec sed -i 's/'\\\\''pengurus_rt'\\\\'', '\\\\''pengurus_rw'\\\\''/'\\\\''ketua_rt'\\\\'', '\\\\''sekretaris_rt'\\\\'', '\\\\''bendahara_rt'\\\\'', '\\\\''ketua_lorong'\\\\'', '\\\\''ketua_rw'\\\\''/g' '{}' ';')",
+      "Bash(find src/app/api -name '*.ts' -exec sed -i 's/'\\\\''pengurus_rt'\\\\''/'\\\\''ketua_rt'\\\\'', '\\\\''sekretaris_rt'\\\\'', '\\\\''bendahara_rt'\\\\'', '\\\\''ketua_lorong'\\\\''/g' '{}' ';')",
+      "Bash(find src/app/api -name '*.ts' -exec sed -i 's/'\\\\''pengurus_rw'\\\\''/'\\\\''ketua_rw'\\\\''/g' '{}' ';')"
     ]
   }
 }
